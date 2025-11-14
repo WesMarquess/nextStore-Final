@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextStore</title>
+    <link rel="icon" href="/Imagens/icone.png" type="image/png">
+    <link rel="stylesheet" href="style-index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="navbar">
+        <nav>
+            <div class="menuAEsquerda">
+                <img src="Imagens/Logo png.png" alt="Logo da Loja" class="logo">
+            </div>
+            <div class="meioBarraPesquisa">
+                <input class="barra-pesquisa" type="text" placeholder="Digite algo como Yunk Vino Type Beat...">
+            </div>
+            <div class="menuADireita">
+                <ul>
+                    <li id="login-li"><a href="login/login.html">Login</a></li>
+                    <li id="cadastro-li"><a href="cadastre-se/cadastre-se.html">Cadastre-se</a></li>
+                    <li id="logout-li" style="display:none;"><a href="#" id="logout-link">Logout</a></li>
+                    <li id="manutencao" style="display:none;"><a href="manutenção/manutencao.html">Manutenção</a></li>
+                    <li id="carrinho" style="display:none;"><a href="carrinho/carrinho.html">Carrinho</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <div class="banner-container">
+        <div class="banner">
+            <img src="Imagens/Background.png" alt="banner do site">
+        </div>
+        <div class="bemvindo">
+            <h1>Seja bem-vindo à NextStore</h1>
+            <h2>Aqui você encontra seu próximo som</h2>
+        </div>
+    </div>
+
+    <section class="apresentacao">
+        <h2>A Batida que Nos Une</h2>
+        <p>
+            Mais que um marketplace, somos uma comunidade movida pela paixão pela música.
+            Nosso propósito é simples: unir pessoas através do som. Seja você um artista
+            procurando a inspiração perfeita ou um produtor querendo compartilhar sua arte,
+            aqui você encontra o espaço ideal para colaborar, criar e crescer.
+        </p>
+    </section>
+
+    <section class="mais-vendidos">
+        <h2>Mais vendidos</h2>
+        <div class="grid-vendidos" id="beats-container"></div>
+    </section>
+
+    <section id="recentes">
+        <h2>Recentes</h2>
+        <div class="recentes" id="beats-recentes"></div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-copyright">
+            <p>&copy; 2025 NextStore. Todos os direitos reservados.</p>
+        </div>
+        <nav class="footer-links">
+            <a href="#">Sobre nós</a>
+            <a href="#">Fale conosco</a>
+        </nav>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+
+    <!-- Ícone e estilo -->
+    <link rel="icon" href="/Imagens/icone.png" type="image/png">
+    <link rel="stylesheet" href="/login/styleLogin.css">
+</head>
+
+<body>
+    <div class="main-content">
+        <!-- Logo -->
+        <a href="/index.html" class="logo-link">
+            <img src="/Imagens/Logo png.png" alt="Logo da Loja" class="logo">
+        </a>
+
+        <!-- Formulário de Login -->
+        <form onsubmit="logar(event)">
+            <h3>Login</h3>
+
+            <input type="text" id="login" placeholder="Digite seu email ou nome de usuário" required>
+            <input type="password" id="senha" placeholder="Digite sua senha" required>
+
+            <input type="submit" value="Entrar">
+
+            <a href="/cadastre-se/cadastre-se.html" class="btn-link">Quero criar uma conta</a>
+        </form>
+    </div>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div class="footer-copyright">
+            <p>&copy; 2025 NextStore. Todos os direitos reservados.</p>
+        </div>
+        <nav class="footer-links">
+            <a href="#">Sobre nós</a>
+            <a href="#">Fale conosco</a>
+        </nav>
+    </footer>
+
+    <!-- Script -->
+    <script src="login.js"></script>
+</body>
+</html>

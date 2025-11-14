@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrinho - NextStore</title>
+    <link rel="icon" href="/Imagens/icone.png" type="image/png">
+    <link rel="stylesheet" href="carrinho.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <nav>
+            <div class="menuAEsquerda">
+                <a href="../index.html"><img src="../Imagens/Logo png.png" alt="Logo da Loja" class="logo"></a>
+            </div>
+            <div class="menuADireita">
+                <ul>
+                    <ul id="navbar">
+                        <li id="login-li"><a href="../login/login.html">Login</a></li>
+                        <li id="cadastro-li"><a href="../cadastre-se/cadastre-se.html">Cadastrar</a></li>
+                        <li id="logout-li" style="display:none"><a href="#" id="logout-link">Logout</a></li>
+                        <li id="carrinho" style="display:none"><a href="../carrinho/carrinho.html">Carrinho</a></li>
+                        <li id="manutencao" style="display:none"><a href="../manutenção/manutencao.html">Manutenção</a></li>
+                    </ul>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container-carrinho">
+        <h1>Seu Carrinho</h1>
+        <div class="carrinho-itens" id="carrinho-itens">
+        </div>
+
+        <div class="carrinho-resumo">
+            <h2>Resumo do Pedido</h2>
+            <p>Total: <span id="total-preco">R$ 0,00</span></p>
+            <button id="btn-pagamento">ir para pagamento</button>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-copyright">
+            <p>&copy; 2025 NextStore. Todos os direitos reservados.</p>
+        </div>
+        <nav class="footer-links">
+            <a href="#">Sobre nós</a>
+            <a href="#">Fale conosco</a>
+        </nav>
+    </footer>
+    <script src="carrinho.js"></script>
+</body>
+
+</html>

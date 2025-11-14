@@ -1,0 +1,202 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1b1b1b, #0f0f0f);
+    color: #f5f5f5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ===== LOGO ===== */
+.logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px 0;
+    /* espaço em cima e embaixo */
+}
+
+a.logo-link {
+    display: inline-block;
+}
+
+a.logo-link img.logo {
+    display: block;
+    width: 160px;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+a.logo-link img.logo:hover {
+    transform: scale(1.05);
+}
+
+
+/* ===== MAIN CONTENT ===== */
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 20px;
+}
+
+/* ===== FORM ===== */
+form {
+    background: #1c1c1c;
+    padding: 35px;
+    border-radius: 12px;
+    width: 340px;
+    text-align: left;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.6);
+}
+
+form h2 {
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+    color: #d4af37;
+    text-align: center;
+    font-weight: 700;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.6);
+}
+
+form p {
+    font-size: 11px;
+    color: #aaa;
+    margin-top: -8px;
+    margin-bottom: 12px;
+}
+
+/* ===== LABELS ===== */
+form label {
+    font-size: 14px;
+    color: #ccc;
+    font-weight: 600;
+}
+
+label::after {
+    content: " *";
+    color: red;
+}
+
+/* ===== INPUTS & SELECT ===== */
+form input[type="text"],
+form input[type="password"],
+form select {
+    display: block;
+    width: 100%;
+    margin: 12px 0 18px 0;
+    padding: 12px;
+    border: 1px solid #333;
+    border-radius: 8px;
+    background: #111;
+    color: #eee;
+    font-size: 14px;
+    transition: border 0.3s, box-shadow 0.3s;
+}
+
+form input[type="text"]:focus,
+form input[type="password"]:focus,
+form select:focus {
+    border: 1px solid #d4af37;
+    outline: none;
+    box-shadow: 0 0 6px rgba(212, 175, 55, 0.6);
+}
+
+form select {
+    appearance: none;
+    cursor: pointer;
+}
+
+/*==== JÁ TENHO UMA CONTA ====*/
+a.btn-link {
+    display: block;
+    text-align: center;
+    margin-top: 12px;
+    padding: 13px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #444, #222);
+    color: #f5f5f5;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+a.btn-link:hover {
+    background: linear-gradient(135deg, #111, #000);
+    color: #d4af37;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+}
+
+/* ===== BOTÃO ===== */
+form button,
+form input[type="submit"] {
+    width: 100%;
+    margin-top: 15px;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #d4af37, #b89220);
+    color: #111;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+form button:hover,
+form input[type="submit"]:hover {
+    background: linear-gradient(135deg, #111, #222);
+    color: #d4af37;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    background-color: #0d0d0d;
+    color: #888;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    border-top: 1px solid #222;
+    font-size: 14px;
+}
+
+.footer a {
+    color: #d4af37;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+    color: #fff;
+}
+
+/* ===== RESPONSIVIDADE ===== */
+@media (max-width: 768px) {
+    .main-content {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+
+    form {
+        width: 90%;
+        max-width: 360px;
+    }
+}

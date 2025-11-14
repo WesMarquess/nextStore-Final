@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagamento - NextStore</title>
+    <link rel="icon" href="/Imagens/icone.png" type="image/png">
+    <link rel="stylesheet" href="pagamento.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <nav>
+            <div class="menuAEsquerda">
+                <a href="../index.html"><img src="../Imagens/Logo png.png" alt="Logo da Loja" class="logo"></a>
+            </div>
+            <div class="menuADireita">
+                <ul>
+                    <li><a href="../index.html">Início</a></li>
+                    <li><a href="../carrinho/carrinho.html">Carrinho</a></li>
+                    <li><a href="../login/login.html">Login</a></li>
+                    <li><a href="../cadastre-se/cadastre-se.html">Cadastrar</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container-pagamento">
+        <h1>Pagamento</h1>
+
+        <div class="resumo-compra">
+            <h2>Resumo do Pedido</h2>
+            <p>Total: <span id="valor-total" onclick="atualizarCarrinho()">R$ 0,00</span></p>
+        </div>
+
+        <form class="form-cartao">
+            <h2>Dados do Cartão</h2>
+
+            <div class="input-group">
+                <label for="nome">Nome no Cartão</label>
+                <input type="text" id="nome" placeholder="Digite o nome na parte frontal do cartão" required>
+            </div>
+
+            <div class="input-group">
+                <label for="numero">Número do Cartão</label>
+                <input type="text" id="numero" maxlength="19" placeholder="0000 0000 0000 0000" required>
+            </div>
+
+            <div class="linha">
+                <div class="input-group">
+                    <label for="validade">Validade</label>
+                    <input type="date" id="validade" maxlength="5" placeholder="Dia/Mês/Ano" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="cvv">CVV</label>
+                    <input type="password" id="cvv" maxlength="3" placeholder="***" required>
+                </div>
+            </div>
+
+            <button type="submit" class="btn-confirmar">Confirmar Pagamento</button>
+        </form>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-copyright">
+            <p>&copy; 2025 NextStore. Todos os direitos reservados.</p>
+        </div>
+        <nav class="footer-links">
+            <a href="#">Sobre nós</a>
+            <a href="#">Fale conosco</a>
+        </nav>
+    </footer>
+    <script src="/carrinho/carrinho.js"></script>
+</body>
+
+
+</html>

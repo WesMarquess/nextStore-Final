@@ -1,0 +1,60 @@
+<title>Cadastre-se</title>
+<link rel="icon" href="/Imagens/icone.png" type="image/png">
+<link rel="stylesheet" href="cadastre-se.css">
+
+<body>
+
+    <div class="logo-container">
+        <a href="/index.html" class="logo-link">
+            <img src="/Imagens/Logo png.png" alt="Logo da Loja" class="logo">
+        </a>
+    </div>
+
+    <div class="main-content">
+        <form>
+            <h2>Cadastre-se</h2>
+
+            <label for="email">Email:</label>
+            <input type="text" id="email" name="email" required>
+
+            <label for="senha">Senha:</label>
+            <input type="password" id="senha" name="senha"  required>
+            <p>Senha que contenha pelo menos 5 caracteres</p>
+
+            <label for="nome">Nome de Usuário:</label>
+            <input type="text" id="nome" name="nome" required>
+
+            <label for="pais">País:</label>
+            <select id="pais" name="pais" required>
+                <option value="">Selecione seu país</option>
+                <option value="br">Brasil</option>
+                <option value="pt">Portugal</option>
+                <option value="us">Estados Unidos</option>
+                <option value="es">Espanha</option>
+                <option value="fr">França</option>
+                <option value="uk">Reino Unido</option>
+            </select>
+
+            <button type="submit">Cadastrar</button>
+
+
+
+            <a href="/login/login.html" class="btn-link">Já possuo uma conta!</a>
+
+        </form>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-copyright">
+            <p>&copy; 2025 NextStore. Todos os direitos reservados.</p>
+        </div>
+        <nav class="footer-links">
+            <a href="#">Sobre nós</a>
+            <a href="#">Fale conosco</a>
+        </nav>
+    </footer>
+
+    <script src="cadastre-se.js"></script>
+</body>
+
+</html>
